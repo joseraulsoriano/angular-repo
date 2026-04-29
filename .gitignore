@@ -1,0 +1,36 @@
+# --- Monorepo angular_general ---
+
+# Node / Angular (todas las profundidades)
+**/node_modules/
+**/dist/
+**/out-tsc/
+**/.angular/cache/
+npm-debug.log*
+yarn-error.log*
+package-lock.json.bak
+
+# Python / Django
+**/venv/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+.env.*.local
+
+# Tests / cobertura
+**/coverage/
+**/libpeerconnection.log
+**/testem.log
+
+# IDE y sistema (cada subproyecto puede ignorar .vscode en su propio .gitignore)
+.idea/
+.DS_Store
+Thumbs.db
+*.sublime-workspace
+
+# Misc
+*.log
+.sass-cache/
+/connect.lock
+__screenshots__/
